@@ -5,7 +5,9 @@ from fastapi.responses import JSONResponse
 import re
 
 app = FastAPI()
-API_KEY = "test123"
+import os
+API_KEY = os.getenv("API_KEY")
+
 
 sessions = {}
 
